@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог | PixelCraft Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=8">
+    <script>
+        (function () {
+            var m = document.cookie.match(/(?:^|; )pcs_theme=([^;]*)/);
+            if (m) document.documentElement.setAttribute("data-theme", decodeURIComponent(m[1]));
+        })();
+    </script>
+</head>
+
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="PexelCraftStudio.html" class="logo">
+                <img src="Pictures/logo-80.png" alt="логотип">
+            </a>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="burger">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </label>
+
+            <nav class="main-nav">
+                <a href="PexelCraftStudio.html" class="nav-link" data-i18n="nav.home">Главная</a>
+                <a href="portfolio.html" class="nav-link" data-i18n="nav.portfolio">Портфолио</a>
+                <a href="PexelCraftStudio.html#services" class="nav-link" data-i18n="nav.services">Услуги</a>
+                <a href="blog.html" class="nav-link active" data-i18n="nav.blog">Блог</a>
+                <a href="contacts.html" class="nav-link" data-i18n="nav.contacts">Контакты</a>
+            </nav>
+            <div class="header-tools">
+                <button type="button" id="btn-theme" class="tool-btn" data-i18n="btn.theme">Тема</button>
+                <button type="button" id="btn-lang" class="tool-btn">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="blog-main">
+        <section class="blog-hero">
+            <div class="container">
+                <h1 class="blog-page-title" data-i18n="blog.title">Блог</h1>
+                <p class="blog-page-sub">Короткие заметки с работы</p>
+            </div>
+        </section>
+        <section class="blog-list-section">
+            <div class="container">
+                <div id="blog-list" class="blog-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo-row">
+                    <a href="PexelCraftStudio.html" class="footer-logo">
+                        <img src="Pictures/logo-80.png" alt="логотип">
+                    </a>
+                    <span class="footer-title">PixelCraft Studio</span>
+                </div>
+                <p class="footer-copy">&copy; 2026 PixelCraft Studio. Все права защищены.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="https://developer.mozilla.org/" target="_blank" class="social-link">MDN</a>
+                <a href="https://vk.com/" target="_blank" class="social-link">VK</a>
+                <a href="https://t.me/" target="_blank" class="social-link">Telegram</a>
+            </div>
+            <div class="footer-top-link">
+                <a href="#top" class="to-top-btn">Наверх <span>&uarr;</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+    <script type="module" src="dist/blog.js"></script>
+</body>
+
+</html>

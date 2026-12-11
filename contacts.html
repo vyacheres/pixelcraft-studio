@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | PixelCraft Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=8">
+    <script>
+        if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+        (function () {
+            var m = document.cookie.match(/(?:^|; )pcs_theme=([^;]*)/);
+            if (m) document.documentElement.setAttribute("data-theme", decodeURIComponent(m[1]));
+        })();
+    </script>
+</head>
+
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="PexelCraftStudio.html" class="logo">
+                <img src="Pictures/logo-80.png" alt="логотип">
+            </a>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="burger">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </label>
+
+            <nav class="main-nav">
+                <a href="PexelCraftStudio.html" class="nav-link" data-i18n="nav.home">Главная</a>
+                <a href="portfolio.html" class="nav-link" data-i18n="nav.portfolio">Портфолио</a>
+                <a href="PexelCraftStudio.html#services" class="nav-link" data-i18n="nav.services">Услуги</a>
+                <a href="blog.html" class="nav-link" data-i18n="nav.blog">Блог</a>
+                <a href="contacts.html" class="nav-link active" data-i18n="nav.contacts">Контакты</a>
+            </nav>
+            <div class="header-tools">
+                <button type="button" id="btn-theme" class="tool-btn" data-i18n="btn.theme">Тема</button>
+                <button type="button" id="btn-lang" class="tool-btn">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="contacts-hero">
+            <div class="container">
+                <h1 class="contacts-title">Контакты</h1>
+                <p class="contacts-subtitle">Расскажите о своём проекте — ответим в течение 24 часов. Ниже форма
+                    обратной связи и короткое видео о студии.</p>
+            </div>
+        </section>
+
+        <div class="contacts-layout">
+
+            <section class="contact-form-section">
+                <h2>Форма обратной связи</h2>
+
+                <form id="contact-form" class="contact-form" action="#" method="post" novalidate>
+                    <div id="form-success" class="form-success"></div>
+
+                    <div class="form-group">
+                        <label for="name">Имя *</label>
+                        <input type="text" id="name" name="name" placeholder="Ваше имя">
+                        <span id="error-name" class="field-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="hannah.h@example.com">
+                        <span id="error-email" class="field-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topic">Тема сообщения *</label>
+                        <select id="topic" name="topic">
+                            <option value="" disabled selected>Выберите тему</option>
+                            <option value="order">Заказ услуги</option>
+                            <option value="question">Вопрос</option>
+                            <option value="offer">Предложение</option>
+                            <option value="other">Другое</option>
+                        </select>
+                        <span id="error-topic" class="field-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Сообщение *</label>
+                        <textarea id="message" name="message" placeholder="Текст сообщения"></textarea>
+                        <span id="error-message" class="field-error"></span>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="agree" name="agree" class="custom-checkbox">
+                        <label for="agree" class="custom-checkbox-label">
+                            <span class="custom-checkbox-box"></span>
+                            <span>Согласен на обработку персональных данных *</span>
+                        </label>
+                        <span id="error-agree" class="field-error"></span>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Отправить</button>
+                </form>
+            </section>
+
+            <div>
+                <div class="contact-info">
+                    <h2>Как с нами связаться</h2>
+                    <ul class="contact-info-list">
+                        <li class="contact-info-item">
+                            <span class="contact-info-label">Email</span>
+                            <span class="contact-info-value"><a href="mailto:hello@pixelcraft.studio">hello@pixelcraft.studio</a></span>
+                        </li>
+                        <li class="contact-info-item">
+                            <span class="contact-info-label">Телефон</span>
+                            <span class="contact-info-value"><a href="tel:+74951234567">+7 (495) 123-45-67</a></span>
+                        </li>
+                        <li class="contact-info-item">
+                            <span class="contact-info-label">Адрес</span>
+                            <span class="contact-info-value">Москва, ул. Дизайнерская, 12</span>
+                        </li>
+                        <li class="contact-info-item">
+                            <span class="contact-info-label">Часы работы</span>
+                            <span class="contact-info-value">Пн–Пт, 10:00–19:00</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="video-section">
+                    <h2>О студии в видео</h2>
+                    <div class="video-wrapper">
+                        <video controls poster="Pictures/video-poster.jpg">
+                            <source src="Pictures/studio-intro.webm" type="video/webm">
+                            <source src="Pictures/studio-intro.mp4" type="video/mp4">
+                            Ваш браузер не поддерживает воспроизведение видео.
+                        </video>
+                    </div>
+                    <p class="video-caption">Короткий ролик о подходе PixelCraft Studio к разработке.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+        <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo-row">
+                    <a href="PexelCraftStudio.html" class="footer-logo">
+                        <img src="Pictures/logo-80.png" alt="логотип">
+                    </a>
+                    <span class="footer-title">PixelCraft Studio</span>
+                </div>
+                <p class="footer-copy">&copy; 2026 PixelCraft Studio. Все права защищены.</p>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://developer.mozilla.org/" target="_blank" class="social-link">MDN</a>
+                <a href="https://vk.com/" target="_blank" class="social-link">VK</a>
+                <a href="https://t.me/" target="_blank" class="social-link">Telegram</a>
+            </div>
+
+            <div class="footer-top-link">
+                <a href="#top" class="to-top-btn">Наверх <span>&uarr;</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+    <script type="module" src="dist/contact-form.js"></script>
+</body>
+
+</html>

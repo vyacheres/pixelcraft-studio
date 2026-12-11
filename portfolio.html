@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | PixelCraft Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=8">
+    <script>
+        if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+        (function () {
+            var m = document.cookie.match(/(?:^|; )pcs_theme=([^;]*)/);
+            if (m) document.documentElement.setAttribute("data-theme", decodeURIComponent(m[1]));
+        })();
+    </script>
+</head>
+
+<body id="top">
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="PexelCraftStudio.html" class="logo">
+                <img src="Pictures/logo-80.png" alt="логотип">
+            </a>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="burger">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </label>
+
+            <nav class="main-nav">
+                <a href="PexelCraftStudio.html" class="nav-link" data-i18n="nav.home">Главная</a>
+                <a href="portfolio.html" class="nav-link active" data-i18n="nav.portfolio">Портфолио</a>
+                <a href="PexelCraftStudio.html#services" class="nav-link" data-i18n="nav.services">Услуги</a>
+                <a href="blog.html" class="nav-link" data-i18n="nav.blog">Блог</a>
+                <a href="contacts.html" class="nav-link" data-i18n="nav.contacts">Контакты</a>
+            </nav>
+            <div class="header-tools">
+                <button type="button" id="btn-theme" class="tool-btn" data-i18n="btn.theme">Тема</button>
+                <button type="button" id="btn-lang" class="tool-btn">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="portfolio-main">
+        <section class="portfolio-hero">
+            <div class="container">
+                <h1 class="portfolio-title">Наши проекты</h1>
+                <p class="portfolio-subtitle">Реализованные проекты, которыми мы гордимся</p>
+            </div>
+        </section>
+
+        <section class="projects-grid-section">
+            <div class="container">
+                <!-- кнопки фильтров -->
+                <div id="portfolio-filters" class="pf-filters">
+                    <button type="button" class="pf-filter-btn is-active" data-cat="all">Все</button>
+                    <button type="button" class="pf-filter-btn" data-cat="Корпоративный сайт">Корпоративный сайт</button>
+                    <button type="button" class="pf-filter-btn" data-cat="Интернет-магазин">Интернет-магазин</button>
+                    <button type="button" class="pf-filter-btn" data-cat="Веб-сервис">Веб-сервис</button>
+                    <button type="button" class="pf-filter-btn" data-cat="Мобильное приложение (PWA)">Мобильное приложение (PWA)</button>
+                </div>
+            </div>
+
+            <div id="projects-container" class="projects-container">
+                <!-- заглушки, пока json грузится -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="Pictures/tecno-service-800.png" alt="ТехноСервис">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Корпоративный сайт</span>
+                        <h3 class="project-title">ТехноСервис</h3>
+                        <p class="project-desc">Многостраничный сайт для IT-компании с каталогом услуг, блогом и личным кабинетом клиента.</p>
+                        <a href="contacts.html" class="project-link">Смотреть кейс</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="Pictures/FreshMarket-800.png" alt="FreshMarket">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Интернет-магазин</span>
+                        <h3 class="project-title">FreshMarket</h3>
+                        <p class="project-desc">Интернет-магазин продуктов с корзиной, системой скидок и интеграцией с доставкой.</p>
+                        <a href="contacts.html" class="project-link">Смотреть кейс</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="Pictures/EcoTrack-800.png" alt="EcoTrack">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Веб-сервис</span>
+                        <h3 class="project-title">EcoTrack</h3>
+                        <p class="project-desc">Сервис для отслеживания экологического следа предприятий с интерактивными дашбордами.</p>
+                        <a href="contacts.html" class="project-link">Смотреть кейс</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="Pictures/MedHelper-800.png" alt="MedHelper">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Мобильное приложение (PWA)</span>
+                        <h3 class="project-title">MedHelper</h3>
+                        <p class="project-desc">Прогрессивное веб-приложение для записи к врачу и управления медицинскими записями.</p>
+                        <a href="contacts.html" class="project-link">Смотреть кейс</a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo-row">
+                    <a href="PexelCraftStudio.html" class="footer-logo">
+                        <img src="Pictures/logo-80.png" alt="логотип">
+                    </a>
+                    <span class="footer-title">PixelCraft Studio</span>
+                </div>
+                <p class="footer-copy">&copy; 2026 PixelCraft Studio. Все права защищены.</p>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://developer.mozilla.org/" target="_blank" class="social-link">MDN</a>
+                <a href="https://vk.com/" target="_blank" class="social-link">VK</a>
+                <a href="https://t.me/" target="_blank" class="social-link">Telegram</a>
+            </div>
+
+            <div class="footer-top-link">
+                <a href="#top" class="to-top-btn">Наверх <span>&uarr;</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+    <script type="module" src="dist/main.js"></script>
+</body>
+
+</html>
